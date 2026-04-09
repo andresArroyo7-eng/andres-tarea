@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es"> 
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Datos Personales</title>
+<style>
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-image: url("IMG/fondo.jpeg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+.container { display:flex; min-height:100vh; }
+nav {
+    width: 150px;
+    background-color: rgba(50,50,50,0.9);
+    display:flex; flex-direction:column; padding:15px;
+    position: fixed; right:0; top:0; height:100%;
+    border-left:2px solid red;
+}
+nav a { color: lightyellow; text-decoration:none; margin:10px 0; font-weight:bold; padding:5px; border-radius:5px; }
+nav a:hover { background-color:red; color:white; }
+.content { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding-right:170px; }
+.content img { border-radius:10px; border:3px solid red; margin-bottom:20px; }
+.content .box { background: rgba(0,0,0,0.6); padding:20px; border-radius:10px; }
+</style>
+</head>
+<body>
+<div class="container">
+    <div class="content">
+        <img src="IMG/fotoandres.jpeg" height="200" width="200">
+        <div class="box">
+            <h1>Datos Personales</h1>
+            <p>Nombre: Caelos Andres Orantes Arroyo</p>
+            <p>Dirección: zona 3 de Villa Nueva, planes de Barcenas, sector Magnolias, eje 4 casa 17</p>
+            <p>Teléfono: 43224216</p>
+            <p>Fecha Nacimiento: 15/01/2008</p>
+            <p>DPI: 3019670240101</p>
+            <p>Email: andresjuegaotravez7@gmail.com</p>
+        </div>
+    </div>
+
+    <nav>
+        <a href="Presentacion.html">Presentación</a>
+        <a href="Generales.html">Datos Personales</a>
+        <a href="Academicos.html">Estudios</a>
+        <a href="Laborales.html">Laborales</a>
+        <a href="Hobbies.html">Hobbies</a>
+        <a href="Referencias.html">Referencias</a>
+    </nav>
+</div>
+</body>
+</html>
